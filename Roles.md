@@ -2,7 +2,7 @@
 Roles can be added by either clicking the `Add role` (+) button to the right of the scenario name or by clicking anywhere inside the scenario. By default, new roles will be Bystanders, but hovering over the `Add role` button brings up settings that allow you to configure what role gets added:
 - Bystander (default): Inserts a Bystander
 - Any role: Inserts an Unknown Alignment role
-- Random role: Inserts a random role (abiding by randomization settings)
+- Random role: Inserts a random role (abiding by [randomization settings](https://github.com/BizzarBlitz/MassacardsScenarioEditor/wiki/Randomizing-roles#randomization-options))
 - Last role duplicate: Inserts a duplicate of the last role in the scenario
 
 There is also the `Fill required roles` option, which inserts the default required roles (Killer, Private Eye, Witness) if they are not present.
@@ -13,7 +13,7 @@ Role alignments sync with the role name whenever it changes, but the option to c
 ## Removing roles
 Roles can be removed by either clicking the `Delete` (X) button by middle clicking the role itself. Similarly to adding roles, middle clicking an empty space in the scenario will delete the last role. To delete all roles, you can click the `Delete all roles` (trash bin) button in the lower right corner of the scenario.
 ## Other role controls
-- Randomize (die) button: Randomizes the role (abiding by randomization settings)
+- Randomize (die) button: Randomizes the role (abiding by [randomization settings](https://github.com/BizzarBlitz/MassacardsScenarioEditor/wiki/Randomizing-roles#randomization-options))
 - Duplicate button: Creates a new role with all the same data (including mismatched alignments)
 - Read wiki entry (book) button: Opens the role's [Massacards Wiki](https://massacards.miraheze.org) entry in a separate tab
   - For alignment roles, this opens the wiki page for the alignment
