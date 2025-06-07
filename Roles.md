@@ -4,6 +4,7 @@ Roles can be added by either clicking the `Add role` (+) button to the right of 
 - Any role: Inserts an Unknown Alignment role
 - Random role: Inserts a random role (abiding by randomization settings)
 - Last role duplicate: Inserts a duplicate of the last role in the scenario
+
 There is also the `Fill required roles` option, which inserts the default required roles (Killer, Private Eye, Witness) if they are not present.
 ## Editing roles
 Any role can be edited by clicking on its name and editing the text. Role names have a case-insensitive autocomplete, which shows up as gray text. Pressing enter will autofill the role name with the displayed autocomplete option. You may also type out the role name manually and it will autofill the name with proper casing.
