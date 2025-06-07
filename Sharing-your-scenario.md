@@ -1,0 +1,1 @@
+To share a scenario, click the `Share` (curved arrow) button in the upper right corner of the scenario. This will bring up the share modal, which displays a more compact version of the scenario. You can either quickly screenshot the scenario, or click the `Copy link` button in the lower right corner to copy a link to the scenario.
