@@ -1,6 +1,6 @@
-Roles can be randomized by hovering over them and clicking the `Randomize` (die) button or by clicking the `Randomize all` (die) button in the upper right corner of the scenario. Alignment roles are excluded from randomization.
+Roles can be randomized by hovering over them and clicking the `Randomize` (die) button or by clicking the `Randomize all` (die) button in the upper right corner of the scenario. [Alignment roles](https://github.com/BizzarBlitz/MassacardsScenarioEditor/wiki/Roles#alignments) are excluded from randomization.
 ## Randomization Options
-Hovering over the `Randomize all` button also shows multiple options for role randomization. Note that these options apply to individual role randomization as well (excluding the "Preserve required roles" option, which is always false)
+Hovering over the `Randomize all` button also shows multiple options for role randomization. Note that these options apply to individual role randomization as well (excluding the "Preserve required roles" option, which is always false for individual roles).
 ### Allow duplicates
 When disabled, roles already present in the scenario will be removed from the role randomization pool. Duplicates will still appear if there are no more available unique roles.
 ### Maintain alignments
